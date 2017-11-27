@@ -9,9 +9,9 @@
 3.  Make a file that resembles the 00_DEMULTIPLEXING_REPORT(since these reads are already demultiplexed).  The file looks like this
 
     sample	r1	r2
-P1-0-0-5	/Users/joevineis/Dropbox/oxygen_gradient/nirS/P1-0-0-5/P1-0-0-5_S25_L001_R1_001.fastq	/Users/joevineis/Dropbox/oxygen_gradient/nirS/P1-0-0-5/P1-0-0-5_S25_L001_R2_001.fastq
-P1-1-5-2	/Users/joevineis/Dropbox/oxygen_gradient/nirS/P1-1-5-2/P1-1-5-2_S26_L001_R1_001.fastq	/Users/joevineis/Dropbox/oxygen_gradient/nirS/P1-1-5-2/P1-1-5-2_S26_L001_R2_001.fastq
-P1-16-16-6	/Users/joevineis/Dropbox/oxygen_gradient/nirS/P1-16-16-6/P1-16-16-6_S30_L001_R1_001.fastq	/Users/joevineis/Dropbox/oxygen_gradient/nirS/P1-16-16-6/P1-16-16-6_S30_L001_R2_001.fastq
+    P1-0-0-5	/Users/joevineis/Dropbox/oxygen_gradient/nirS/P1-0-0-5/P1-0-0-5_S25_L001_R1_001.fastq	/Users/joevineis/Dropbox/oxygen_gradient/nirS/P1-0-0-5/P1-0-0-5_S25_L001_R2_001.fastq
+    P1-1-5-2	/Users/joevineis/Dropbox/oxygen_gradient/nirS/P1-1-5-2/P1-1-5-2_S26_L001_R1_001.fastq	/Users/joevineis/Dropbox/oxygen_gradient/nirS/P1-1-5-2/P1-1-5-2_S26_L001_R2_001.fastq
+    P1-16-16-6	/Users/joevineis/Dropbox/oxygen_gradient/nirS/P1-16-16-6/P1-16-16-6_S30_L001_R1_001.fastq	/Users/joevineis/Dropbox/oxygen_gradient/nirS/P1-16-16-6/P1-16-16-6_S30_L001_R2_001.fastq
 
 # nirS
 
