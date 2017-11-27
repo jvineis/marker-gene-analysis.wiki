@@ -3,10 +3,11 @@ I downloaded each of the marker gene files nirS, dsrB, and nrfA from a (google d
 
 Do something like this to create a directory for each of the samples that will contain each R1 and R2 file/sample
 
-     mv Joh
-     ls *.gz | cut -f 1 -d "_" | sort | uniq > samples.txt
-     for i in `cat samples.txt`; do mkdir $i; done
-     for i in `cat samples.txt`; do mv $i*.fastq $i; done
+    mv John_nirS nirS
+    cd nirS
+    ls *.gz | cut -f 1 -d "_" | sort | uniq > samples.txt
+    for i in `cat samples.txt`; do mkdir $i; done
+    for i in `cat samples.txt`; do mv $i*.fastq $i; done
 
 Make a file that resembles the 00_DEMULTIPLEXING_REPORT(since these reads are already demultiplexed).  The file looks like this
 
