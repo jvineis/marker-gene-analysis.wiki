@@ -53,4 +53,28 @@ Pad the sequences
     
 remove all of the merged filtered data keeping only the sequences-to-decompose-padded.fa file.  Create a new directory in the oxygen_gradient dir called nirS-MED-analysis and run the MED script with a min substative abundance of 20
 
-   decompose ../nirS/sequences-to-decompose-padded.fa -M 20  
+    decompose ../nirS/sequences-to-decompose-padded.fa -M 20  
+
+# nrfA
+The same filtering method was applied to nrfA with the exception of the config_generator.shx.  Here it is shown below
+
+    #!/bin/bash
+    iu-gen-configs 00-file-tomake-ini.txt --r1 ^CA[A,G]TG[C,T]CA[C,T]GT[C,G,T]GA[A,G]T --r2 ^T[A,T].GGCAT[A,G]TG[A,G]CA[A,G]TC
+
+    for i in *.ini
+    do
+        iu-merge-pairs $i --marker-gene-stringent --max-num-mismatches 3
+    done
+
+# dsrB
+Once again its the same and here is the config_generator.shx
+
+    for i in *.ini
+    do
+        iu-merge-pairs $i --enforce-Q30-check
+    done
+
+    for i in *MERGED
+    do
+        iu-filter-merged-reads $i -m 3
+    done
