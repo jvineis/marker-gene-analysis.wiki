@@ -33,6 +33,7 @@ To filter out all reads with more than three mismatches in the merged region and
     done
 
 You may notice that many failed to merge.  I created a summary of the reads lost during this step
+   
     sample	raw	filtered	percent-retained
     P1-0-0-5	26052	15446	59.28911408
     P1-1-5-2	22733	13703	60.27800994
