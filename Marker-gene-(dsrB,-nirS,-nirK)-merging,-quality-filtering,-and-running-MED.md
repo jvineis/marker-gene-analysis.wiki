@@ -69,6 +69,7 @@ The same filtering method was applied to nrfA with the exception of the config_g
 # dsrB
 Once again its the same and here is the config_generator.shx
 
+    iu-gen-configs 00-file-tomake-ini.txt --r1-prefix ^CA[T,C]AC.CA[A,G]GG.TGG --r2-prefix ^CAGTT[A,G,T]CC[A,G]CAG[A,T]ACAT
     for i in *.ini
     do
         iu-merge-pairs $i --enforce-Q30-check
@@ -78,3 +79,5 @@ Once again its the same and here is the config_generator.shx
     do
         iu-filter-merged-reads $i -m 3
     done
+
+
